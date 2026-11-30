@@ -38,8 +38,8 @@ const CONFIG = {
 	language: 'en', // More languages in https://openweathermap.org/current#multi
 
 	trackLocation: true, // If false or an error occurs, the app will use the lat/lon below
-	defaultLatitude: '36.516',
-	defaultLongitude: '-76.172',
+	defaultLatitude: '36.516389',
+	defaultLongitude: '-76.172778',
 
 	// Autochange
 	autoChangeTheme: false,
