@@ -36,6 +36,7 @@ async function setPosition() {
 
 async function getWeather() {
   const position = await setPosition();
+  console.log(position);
   let api = `https://api.openweathermap.org/data/2.5/weather?lat=${position.lat}&lon=${position.lon}&lang=${CONFIG.language}&appid=${key}`;
 
   let response = await fetch(api).catch(err => {
